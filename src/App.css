@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #dfe8e8;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  color: #8b004f;
+  font-size: 36px;
+}
+
+.subtitle {
+  color: #7608e4;
+  margin-bottom: 30px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgb(161, 203, 19);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(14, 94, 39, 0.1);
+}
+
+.card button {
+  background-color: #8b004f;
+  color: rgb(8, 0, 0);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+  
